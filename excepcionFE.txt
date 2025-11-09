@@ -1,0 +1,34 @@
+------------------------------------------------------------
+31/12/2024 16:28:47
+RuntimeError: Archivos no encontrados: C:\Sistema\privada2048.key, C:\Sistema\20237972032.crt
+
+Traceback (most recent call last):
+  File "utils.pyc", line 150, in capturar_errores_wrapper
+  File "wsaa.pyc", line 161, in SignTRA
+  File "wsaa.pyc", line 92, in sign_tra
+RuntimeError: Archivos no encontrados: C:\Sistema\privada2048.key, C:\Sistema\20237972032.crt
+
+
+
+------------------------------------------------------------
+31/12/2024 16:28:49
+AttributeError: 'bool' object has no attribute 'startswith'
+
+Traceback (most recent call last):
+  File "utils.pyc", line 245, in Conectar
+  File "pysimplesoap\client.pyc", line 98, in __init__
+AttributeError: 'bool' object has no attribute 'startswith'
+
+
+
+------------------------------------------------------------
+31/12/2024 16:28:51
+AttributeError: 'NoneType' object has no attribute 'loginCms'
+
+Traceback (most recent call last):
+  File "utils.pyc", line 150, in capturar_errores_wrapper
+  File "wsaa.pyc", line 166, in LoginCMS
+AttributeError: 'NoneType' object has no attribute 'loginCms'
+
+
+

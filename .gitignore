@@ -1,0 +1,17 @@
+# Compilados / binarios
+*.exe
+*.dll
+*.ocx
+*.ocb
+*.lib
+*.pdb
+*.tlh
+*.tli
+*.idb
+*.ilk
+*.obj
+*.exp
+*.lib
+*.log
+*.tmp
+*.vbw  
